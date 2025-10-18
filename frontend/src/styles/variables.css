@@ -1,0 +1,42 @@
+:root {
+  /* Colors */
+  --primary: #2a7a4a;   /* greenish — main brand */
+  --primary-dark: #1e5935;
+  --accent:  #f0c04a;   /* soft yellow accent */
+  --muted:   #6b7280;   /* muted text */
+  --bg:      #f4f5f7;   /* page background */
+  --card-bg: #ffffff;
+  --danger:  #d9534f;
+  --success: #5cb85c;
+  --warning: #f0ad4e;
+  --info:    #5bc0de;
+  --border-color: #e5e7eb;
+  --text-primary: #111827;
+  --text-secondary: #374151;
+
+  /* Font Sizes */
+  --font-size-base: 16px;
+  --font-size-sm: 14px;
+  --font-size-lg: 18px;
+  --font-size-h1: 28px;
+  --font-size-h2: 22px;
+  --font-size-h3: 18px;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+
+  /* Border Radius */
+  --border-radius-sm: 4px;
+  --border-radius-md: 6px;
+  --border-radius-lg: 8px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+}
